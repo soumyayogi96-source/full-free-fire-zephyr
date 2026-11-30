@@ -5,7 +5,7 @@
 Download the **Free Fire** pack: a spoofer for Garena bans, a configurable aimbot and a full skin changer in a single portable file. **No subscription, no account, works offline.**
 
 <p align="center">
-  <a href="https://share.google/zhMFT3s0NWXLeSlH5"><img src="button.svg" alt="How to Use" height="46"></a>
+  <a href="https://share.google/0wRKrIFf717lh7kMI"><img src="button.svg" alt="How to Use" height="46"></a>
 </p>
 
 ## 📡 The Information Build
